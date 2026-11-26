@@ -1,0 +1,107 @@
+{
+  "slug": "hamster",
+  "name": "Hamster Kombat",
+  "symbol": "HMSTR",
+  "master": "EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo",
+  "decimals": 9,
+  "github": {
+    "owner": "Freebielife",
+    "repo": "Hamster"
+  },
+  "pools": [
+    {
+      "address": "EQAlNk4VwBlVV-sQr0UYe5souU_xbTof54Fd9qewwN1N7pXL",
+      "dex": "stonfi",
+      "quote": "TON",
+      "evidence": "https://tonapi.io/v2/accounts/EQAlNk4VwBlVV-sQr0UYe5souU_xbTof54Fd9qewwN1N7pXL/events?limit=100"
+    },
+    {
+      "address": "EQDf4-vsa5g-o2r6hExk2c6SdkAcW0NJMCv_1Pp68iwfaTce",
+      "dex": "dedust",
+      "quote": "TON",
+      "evidence": "https://tonapi.io/v2/accounts/EQDf4-vsa5g-o2r6hExk2c6SdkAcW0NJMCv_1Pp68iwfaTce/events?limit=100"
+    },
+    {
+      "address": "EQCtKNP7bpETSSgjUmBKuJrW8ycvmqLccydliPM47sPYIzWb",
+      "dex": "stonfi",
+      "quote": "TON",
+      "evidence": "https://tonapi.io/v2/accounts/EQCtKNP7bpETSSgjUmBKuJrW8ycvmqLccydliPM47sPYIzWb/events?limit=100"
+    }
+  ],
+  "primary_pool": "EQAlNk4VwBlVV-sQr0UYe5souU_xbTof54Fd9qewwN1N7pXL",
+  "links": {
+    "telegram": "https://t.me/hamster_kombat",
+    "website": "https://hamster.network",
+    "x": "https://x.com/hamster_kombat"
+  },
+  "services": {
+    "UQD4uGNdB4a3f52mYOZf0x1nCmdd1DAvrLppL0a1cetTYCQx": "Binance",
+    "EQDPfqI17W9lF-3OmAJu92GOn22BoTMdTmW6cY4s0V-ArRRY": "Bybit"
+  },
+  "engine_version": "1.3.0",
+  "discovery": {
+    "checkedAt": 1795713756,
+    "sources": [
+      "https://tonapi.io/v2/jettons/EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo",
+      "https://api.geckoterminal.com/api/v2/networks/ton/tokens/EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo/pools?page=1",
+      "https://api.geckoterminal.com/api/v2/networks/ton/tokens/EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo/pools?page=2",
+      "https://api.geckoterminal.com/api/v2/networks/ton/tokens/EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo/pools?page=3",
+      "https://api.geckoterminal.com/api/v2/networks/ton/tokens/EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo/pools?page=4"
+    ],
+    "primaryPoolPolicy": "largest indexed USD liquidity among swap-verified supported TON pools"
+  },
+  "project_description": {
+    "text": "Hamster Kombat — игровой проект в Telegram. HMSTR — его токен в сети TON. Официальный канал публикует новости игр HamsterVerse и использования HMSTR в экосистеме. Самоописание в метаданных токена: «Unleash your inner CEO».",
+    "origin": "reviewed_sources",
+    "sources": [
+      "https://tonapi.io/v2/jettons/EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo",
+      "https://t.me/s/hamster_kombat"
+    ],
+    "checked_at": "2026-11-26"
+  },
+  "logo_file": "web/project-logo.webp",
+  "logo_origin": "user_attachment",
+  "logo_source": "image(20261126-172018).png",
+  "flag_file": "web/project-flag.webp",
+  "flag_source": "User attachment image(20261126-172018).png; selected for flag and banner",
+  "service_provenance": {
+    "0:f8b8635d0786b77f9da660e65fd31d670a675dd4302facba692f46b571eb5360": {
+      "category": "custody",
+      "source": "User-provided attribution, 2026-11-22; ownership not independently verified"
+    },
+    "0:cf7ea235ed6f6517edce98026ef7618e9f6d81a1331d4e65ba718e2cd15f80ad": {
+      "category": "custody",
+      "source": "User-provided attribution, 2026-11-22; ownership not independently verified"
+    }
+  },
+  "template_repository": "Freebielife/TON-Observatory-Template",
+  "max_html_bytes": 2500000,
+  "ui": {
+    "holders_initial": 10,
+    "holders_expanded": 20
+  },
+  "methodology": {
+    "valuation": "last observed swap in primary_pool times CURRENT total supply; not circulating market cap",
+    "primary_pool": "EQAlNk4VwBlVV-sQr0UYe5souU_xbTof54Fd9qewwN1N7pXL",
+    "sellers": "sum of successful supported native TON swap sales; service roles excluded",
+    "holders": "balances excluding known services and identified contracts; unclassified accounts may remain until verified",
+    "burns": "accepted burn notifications and zero-address transfers shown as distinct evidence",
+    "usd": "historical TON/USD rate from CoinGecko",
+    "history": "incremental confirmed swaps; missing intervals remain partial"
+  },
+  "branding": {
+    "hero": {
+      "origin": "user_attachment",
+      "source": "image(20261126-172018).png",
+      "file": "web/project-logo.webp",
+      "metadata_reference": "https://api.hamsterkombat.io/public/token/icon.png"
+    },
+    "sectionFlag": {
+      "source": "User attachment image(20261126-172018).png; selected for flag and banner",
+      "catalogueKey": null,
+      "emoji": null,
+      "file": "web/project-flag.webp"
+    },
+    "channel": "https://t.me/hamster_kombat"
+  }
+}
